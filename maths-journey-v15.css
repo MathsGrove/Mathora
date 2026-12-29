@@ -99,3 +99,91 @@ body.mg-report-reader .mg7-page{scroll-margin-top:90px}
  .mg13-passage.mg13-active .mg15-galaxy-core,.mg13-passage.mg13-active .mg15-galaxy-core-ring{animation:none!important}
 }
 @media print{.mg15-wayfinder,.mgr-chapters,.mgr-reader-progress{display:none!important}.mg15-week-fill{transform:none!important}}
+
+
+/* MathsGrove / Studio Edition — editorial typography, quieter surfaces and direct navigation.
+   Scoped to the public homepage: private workspaces and the report reader are unchanged. */
+body.mg-site.mg-premium{--pr-ink:#11263c;--pr-muted:#4c6072;--pr-paper:#faf9f6;--pr-accent:#8c6944;--pr-line:#e2ddd5;--pr-radius:18px;background:var(--pr-paper);color:var(--pr-ink)}
+body.mg-site.mg-premium .wrap{max-width:1320px;padding-inline:clamp(20px,4.6vw,64px)}
+body.mg-site.mg-premium .preview-banner{background:#11263c;color:#f0e7d8;border:0;font-size:11px;padding:9px 16px;letter-spacing:.045em}
+body.mg-site.mg-premium .site-header{background:rgba(250,249,246,.97);border-bottom:1px solid var(--pr-line)}
+body.mg-site.mg-premium .nav-row{height:74px}
+body.mg-site.mg-premium .mg-brand{letter-spacing:-.045em}
+body.mg-site.mg-premium .nav-row nav>a{font-size:13px;font-weight:650}
+body.mg-site.mg-premium .nav-row nav>.mg-nav-login{border-radius:100px;min-height:44px;padding:12px 21px;background:#11263c}
+body.mg-site.mg-premium .mg-hero.mg8-welcome-hero{background:radial-gradient(ellipse at 88% 18%,#29465a 0,transparent 56%),linear-gradient(115deg,#0b192b,#142b40 100%);border-bottom:0}
+body.mg-site.mg-premium .mg-hero.mg8-welcome-hero:after{display:none}
+body.mg-site.mg-premium .mg11-atmosphere{opacity:.16}
+body.mg-site.mg-premium .mg11-atmosphere *{animation:none!important}
+body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-grid{min-height:0;max-width:1320px;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,80px);padding-block:clamp(60px,7vw,100px)!important}
+body.mg-site.mg-premium .mg-hero h1{font-size:clamp(52px,6.2vw,91px);line-height:.99;letter-spacing:-.045em;color:#fffaf1;margin:18px 0 24px;max-width:720px}
+body.mg-site.mg-premium .mg-hero h1 em{color:#e1c8a7;font-style:italic}
+body.mg-site.mg-premium .mg5-hero-kicker{background:transparent;border:0;padding:0;color:#dec5a5;font-size:11px;letter-spacing:.16em}
+body.mg-site.mg-premium .mg5-hero-kicker i{background:#dfc7a7}
+body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-lead{font-size:17px;line-height:1.7;color:#e0e8ee;max-width:490px;margin-bottom:25px}
+body.mg-site.mg-premium .mg-hero .mg-actions{display:flex;flex-wrap:wrap;gap:12px}
+body.mg-site.mg-premium .mg-button{min-height:50px;border-radius:100px;padding-inline:22px;font-size:13px;line-height:1.4}
+body.mg-site.mg-premium .mg-hero .mg-button-primary{background:#f4e7d4;color:#12283d;border-color:#f4e7d4}
+body.mg-site.mg-premium .mg-hero .mg-button-primary:hover{background:#fff9ef;color:#11263c}
+body.mg-site.mg-premium .mg-hero .mg-button-secondary{color:#f9f4eb;background:transparent;border:1px solid #b8c6d188}
+body.mg-site.mg-premium .mg-hero .mg-button-secondary:hover{background:#ffffff15}
+body.mg-site.mg-premium .mg9-hero-signature{margin-top:24px;border:0;border-top:1px solid #d6c5ad55;background:transparent;border-radius:0;padding:17px 0 7px;box-shadow:none}
+body.mg-site.mg-premium .mg9-hero-signature strong{font-size:22px}
+body.mg-site.mg-premium .mg9-hero-signature:hover{transform:none;background:transparent}
+body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-details{margin-top:23px;gap:16px}
+body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-details span{font-size:11px;color:#dce6ed}
+body.mg-site.mg-premium .mg8-welcome-note{color:#c0cfdb;font-size:11px;line-height:1.65}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-evidence-hero{background:#fff;border:1px solid #e3ddd5;border-radius:22px;overflow:hidden;transform:none;box-shadow:0 28px 70px #040d1b55}
+body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-product:hover .mg6-evidence-hero{transform:none;box-shadow:0 28px 70px #040d1b55}
+body.mg-site.mg-premium .mg6-proof-top{background:#faf8f4;padding:19px 24px}
+body.mg-site.mg-premium .mg6-proof-kicker{color:#755637}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-body{padding:clamp(18px,2.7vw,30px);min-height:0}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-heading{font-size:clamp(30px,3.2vw,40px);line-height:1.05}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-desc{font-size:13px;line-height:1.6;color:#4c6072}
+body.mg-site.mg-premium .mg6-proof-steps{padding:4px;background:#f1eee8;border-radius:12px;gap:4px}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-tab{border:0;border-radius:8px;min-height:44px;font-size:11px;padding:10px 4px;color:#40576b;background:transparent}
+body.mg-site.mg-premium .mg6-proof-tab[aria-selected="true"]{color:#fff;background:#17344d;box-shadow:0 2px 6px #11263c26}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-stage{background-color:#faf9f6;background-image:linear-gradient(#c7cfd528 1px,transparent 1px),linear-gradient(90deg,#c7cfd528 1px,transparent 1px);background-size:24px 24px;border:1px solid #e0ddd5;border-radius:12px;min-height:192px;padding:22px}
+body.mg-site.mg-premium .mg6-proof-stage-label{color:#795a3d}
+body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-note{font-size:13px;line-height:1.6;color:#40566b}
+body.mg-site.mg-premium .mg6-proof-bottom{padding:16px 22px;background:#10283d}
+body.mg-site.mg-premium .mg15-wayfinder{background:#fff;border-color:#e5e0d9}
+body.mg-site.mg-premium .mg15-wayfinder-inner{padding-block:12px}
+body.mg-site.mg-premium .mg15-wayfinder-heading{display:none}
+body.mg-site.mg-premium .mg15-wayfinder a{min-height:56px;color:#17344d;font-size:13px}
+body.mg-site.mg-premium .mg15-wayfinder a span{font-size:13px}
+body.mg-site.mg-premium .mg15-wayfinder b{color:#8c6944}
+body.mg-site.mg-premium :is(.mg3-section,.mg8-entry,.mg5-case-section,.mg6-process){padding-block:clamp(58px,7vw,100px)}
+body.mg-site.mg-premium :is(.mg3-intro,.mg5-section-heading,.mg8-entry-heading,.mg6-process-heading){margin-bottom:32px}
+body.mg-site.mg-premium :is(.mg3-intro h2,.mg8-entry-heading h2,.mg5-section-heading h2,.mg6-process-heading h2,.mg3-faq h2){font-size:clamp(42px,5.2vw,72px);line-height:1.02;letter-spacing:-.035em}
+body.mg-site.mg-premium :is(.mg3-intro h2,.mg8-entry-heading h2,.mg5-section-heading h2,.mg6-process-heading h2,.mg3-faq h2) em{color:#866442;font-style:italic}
+body.mg-site.mg-premium :is(.mg3-lead,.mg8-entry-heading>p,.mg6-process-heading>p){font-size:16px;line-height:1.7}
+body.mg-site.mg-premium .mg3-programmes,body.mg-site.mg-premium .mg3-report-section{background:#faf9f6}
+body.mg-site.mg-premium .mg8-entry{background:#f0ede7}
+body.mg-site.mg-premium .mg-v3 .mg3-tiles{gap:18px}
+body.mg-site.mg-premium .mg-v3 .mg3-tier{border-radius:18px;padding:clamp(20px,2.5vw,30px);border-color:#e0dcd4;box-shadow:0 7px 24px #11263c08}
+body.mg-site.mg-premium .mg-v3 .mg3-tier.is-active{border:2px solid #96744e;background:#fffdf9;box-shadow:0 12px 30px #11263c12}
+body.mg-site.mg-premium .mg-v3 .mg3-tier h3{font-size:clamp(34px,3.3vw,44px);letter-spacing:-.035em}
+body.mg-site.mg-premium .mg-v3 .mg3-tier>p{font-size:14px;line-height:1.65;color:#4c6072;min-height:0;flex:1}
+body.mg-site.mg-premium .mg-v3 .mg3-tier-metric span{font-size:12px;color:#4c6072}
+body.mg-site.mg-premium .mg-v3 .mg3-tier button{min-height:46px;border-radius:100px}
+body.mg-site.mg-premium .mg-v3 .mg3-chip{white-space:normal;line-height:1.35}
+body.mg-site.mg-premium .mg8-entry-card{border-radius:18px;min-height:0;padding:clamp(22px,3vw,34px);box-shadow:0 8px 28px #11263c0a}
+body.mg-site.mg-premium .mg8-entry-card h3{font-size:clamp(35px,3.6vw,46px);margin:25px 0 12px}
+body.mg-site.mg-premium .mg8-entry-card p{font-size:14px;color:#40566b}
+body.mg-site.mg-premium :is(.mg5-browser,.mg5-selector,.mg3-report-sheet,.mg3-board,.mg3-feedback,.mg3-specimen,.mg-report-compact,.mg6-process-card,.mg15-tier-comparison){border-radius:18px}
+body.mg-site.mg-premium .mg5-browser{box-shadow:0 18px 48px #11263c13}
+body.mg-site.mg-premium .mg9-signature-feature{background:linear-gradient(120deg,#0e2035,#1d394d);padding-block:clamp(66px,8vw,112px)}
+body.mg-site.mg-premium .mg-final{background:#10263b}
+body.mg-site.mg-premium .mg-footer{border-top:1px solid #ddd7ce}
+body.mg-site.mg-premium :is(a,button,summary,input,select,textarea):focus-visible{outline:3px solid #387a9f;outline-offset:3px}
+body.mg-site.mg-premium .mg-hero :is(a,button):focus-visible,body.mg-site.mg-premium .mg9-signature-feature a:focus-visible{outline-color:#f2d9b5}
+body.mg-site.mg-premium.mg9-motion-ready .mg9-reveal{opacity:1!important;transform:none!important}
+body.mg-site.mg-premium :is(.mg-hero-copy,.mg-hero-product){animation:none!important;opacity:1!important;transform:none!important}
+body.mg-site.mg-premium :is(.mg3-table-wrap,.mg5-browser,.mg3-board,.mg3-specimen){min-width:0}
+body.mg-site.mg-premium .mg3-table-wrap{overflow-x:auto}
+body.mg-site.mg-premium .mg3-canvas{max-width:100%}
+@media(max-width:1000px){body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-grid{grid-template-columns:1fr;max-width:780px;gap:36px}body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-copy{max-width:100%}body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-product{max-width:100%;width:100%;margin:0}body.mg-site.mg-premium .mg-hero h1{font-size:clamp(52px,9vw,84px)}}
+@media(max-width:800px){body.mg-site.mg-premium .nav-row{height:65px}body.mg-site.mg-premium .nav-row nav{gap:3px;padding:12px 20px 20px;background:#faf9f6}body.mg-site.mg-premium .nav-row nav>a:not(.mg-nav-login){padding:12px 8px;min-height:44px}body.mg-site.mg-premium .mobile-toggle{min-width:44px;min-height:44px;border-radius:12px}body.mg-site.mg-premium .mg15-wayfinder-inner{display:grid;grid-template-columns:1fr 1fr;overflow:visible}body.mg-site.mg-premium .mg15-wayfinder a{min-width:0;justify-content:flex-start;border:0;padding:8px 10px}body.mg-site.mg-premium .mg-v3 .mg3-tiles{grid-template-columns:1fr}}
+@media(max-width:560px){body.mg-site.mg-premium .wrap{padding-inline:18px}body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-grid{padding-block:40px 52px!important;gap:27px}body.mg-site.mg-premium .mg-hero h1{font-size:clamp(46px,11.5vw,64px);line-height:1.02}body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-lead{font-size:15px}body.mg-site.mg-premium .mg-hero .mg-actions{display:grid;grid-template-columns:1fr}body.mg-site.mg-premium .mg-hero .mg-actions a{width:100%;justify-content:space-between}body.mg-site.mg-premium .mg8-welcome-hero .mg6-proof-stage{min-height:184px;padding:15px}body.mg-site.mg-premium .mg6-proof-top,body.mg-site.mg-premium .mg6-proof-bottom{padding:14px 15px}body.mg-site.mg-premium .mg6-proof-bottom{flex-wrap:wrap}body.mg-site.mg-premium .mg6-proof-equation{overflow-wrap:anywhere}body.mg-site.mg-premium .mg15-wayfinder a span{font-size:12px}body.mg-site.mg-premium .mg-v3 .mg3-tier header{flex-wrap:wrap}body.mg-site.mg-premium .mg8-welcome-hero .mg-hero-details{display:flex;gap:9px 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body.mg-site.mg-premium :is(a,button,.mg3-tier,.mg8-entry-card){transition:none!important;transform:none!important}}
