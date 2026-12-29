@@ -391,6 +391,7 @@ try{
   page.on('pageerror',error=>errors.push(error.message));
   try{
    await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+   assert.ok(await page.locator('body.mg-premium').count(),'Premium homepage is activated');
    assert.equal(await page.locator('#mg13-passage').isVisible(),false,'Gallery starts hidden');
    assert.equal(await page.locator('.mg13-tile').count(),24,'Gallery contains 24 mathematical panels');
    assert.equal(await page.locator('.mg13-tile-label').count(),0,'No word labels on mathematical galaxy tiles');
@@ -407,11 +408,9 @@ try{
    assert.ok(await page.locator('.mg13-number-trail').count(),'Interactive examiner proof tabs get instant number trails');
    assert.equal(await page.locator('#mg13-passage').isVisible(),false,'Small tabs must not block reading');
    await page.locator('.mg-hero a[href="#services"]').click();
-   await page.waitForFunction(()=>!document.getElementById('mg13-passage').hidden,{timeout:3500});
-   assert.equal(await page.locator('#mg13-passage').getAttribute('data-scene'),'programmes','Programme gallery uses its own scene');
-   assert.equal(await page.locator('#mg13-passage').getAttribute('data-mode'),'major','Main chapter uses full gallery');
-   await page.waitForFunction(()=>location.hash==='#services'&&document.getElementById('mg13-passage').hidden,null,{timeout:6000});
-   assert.equal(await page.locator('#services').isVisible(),true,'Programme gallery reaches intended destination');
+   await page.waitForFunction(()=>location.hash==='#services',null,{timeout:3000});
+   assert.equal(await page.locator('#mg13-passage').isVisible(),false,'Direct chapter links must not block navigation');
+   assert.equal(await page.locator('#services').isVisible(),true,'Direct navigation reaches intended destination');
    await page.screenshot({path:resolve(screenshotDir,'maths-gallery-programmes.png'),fullPage:false});
    await page.locator('[data-mg4-report="signature"]').click();
    await page.waitForFunction(()=>!document.getElementById('mg13-passage').hidden,{timeout:3500});
